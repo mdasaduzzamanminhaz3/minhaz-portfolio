@@ -81,9 +81,9 @@ export const projects: Project[] = [
     client: "https://github.com/mdasaduzzamanminhaz3/Bazar-Dor",
   },
   {
-    name: "Ayojon - Event Management Platform",
-    kind: "FullStack",
-    desc: "Ayojon is a full-stack event management platform that allows users to discover upcoming events, create and manage their own events, and join events that match their interests. It features secure authentication, event categorization, event registration, and personalized event management with a responsive interface and light/dark mode support.",
+    name: "PizzaHub | Pizza Ordering & Delivery Platform",
+    kind: "Full Stack",
+    desc: "PizzaHub is a full-stack pizza ordering and delivery platform featuring role-based Customer, Vendor, and Admin workflows, secure authentication, menu management, order lifecycle tracking, and Stripe-powered payments and vendor premium subscriptions.",
     tech: [
       "Next.js",
       "TypeScript",
@@ -92,16 +92,19 @@ export const projects: Project[] = [
       "Better Auth",
       "JWT",
       "Shadcn",
+      "Stripe",
+      "Tailwind CSS"
     ],
-    live: "https://ayojon-client.vercel.app/",
-    client: "https://github.com/mdasaduzzamanminhaz3/Ayojon-client",
-    server: "https://github.com/mdasaduzzamanminhaz3/Ayojon-server",
+    live: "https://pizza-hub-delta.vercel.app",
+    client: "https://github.com/mdasaduzzamanminhaz3/pizzahub-client",
+    server: "https://github.com/mdasaduzzamanminhaz3/pizzahub-server",
   },
   {
     name: "PhiMart – E-commerce REST API",
-    kind: "Backend",
+    kind: "Full Stack",
     desc: "Product, category, cart and order management with JWT authentication.",
     tech: ["Django REST Framework", "PostgreSQL", "JWT"],
+    client:"https://eco-track-client-phi.vercel.app",
     server: "https://e-commerce-azure-zeta.vercel.app/api/v1/auth/",
   },
 ];
